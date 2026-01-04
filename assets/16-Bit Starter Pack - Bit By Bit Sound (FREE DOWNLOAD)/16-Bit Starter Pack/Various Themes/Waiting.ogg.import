@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://jmf52agis1ol"
+path="res://.godot/imported/Waiting.ogg-16b6ef53d43c66817bdc4ff11acaa3d3.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Various Themes/Waiting.ogg"
+dest_files=["res://.godot/imported/Waiting.ogg-16b6ef53d43c66817bdc4ff11acaa3d3.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://c1rxegey0kfto"]
+
+[ext_resource type="Script" uid="uid://bwy0nmoqfhk0m" path="res://Scripts/door_2.gd" id="1_8631h"]
+[ext_resource type="Texture2D" uid="uid://o7miiwew72cl" path="res://Treasure Hunters/Merchant Ship/Sprites/Box/Idle/1.png" id="1_ev7nd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8631h"]
+size = Vector2(11, 60)
+
+[node name="Door2" type="StaticBody2D"]
+script = ExtResource("1_8631h")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(1, 27)
+scale = Vector2(0.35714287, 3.409091)
+texture = ExtResource("1_ev7nd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.5, 27)
+shape = SubResource("RectangleShape2D_8631h")

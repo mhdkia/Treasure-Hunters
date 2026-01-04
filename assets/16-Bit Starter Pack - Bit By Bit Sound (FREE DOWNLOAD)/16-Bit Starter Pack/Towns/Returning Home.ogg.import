@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d18vl8c3dw1sb"
+path="res://.godot/imported/Returning Home.ogg-575f1b21a0d782a5432fe8be99995745.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Towns/Returning Home.ogg"
+dest_files=["res://.godot/imported/Returning Home.ogg-575f1b21a0d782a5432fe8be99995745.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

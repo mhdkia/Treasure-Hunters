@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c4ew8ux3iomr0"
+path="res://.godot/imported/Journey Across the Blue.ogg-b00be3a52134d8ef7c573dcdad9562df.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Overworld/Journey Across the Blue.ogg"
+dest_files=["res://.godot/imported/Journey Across the Blue.ogg-b00be3a52134d8ef7c573dcdad9562df.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

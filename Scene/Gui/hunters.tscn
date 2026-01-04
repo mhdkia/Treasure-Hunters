@@ -1,0 +1,53 @@
+[gd_scene load_steps=8 format=3 uid="uid://dxvu2gkw5gtec"]
+
+[ext_resource type="Texture2D" uid="uid://m8lgrtphlfh3" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/8.png" id="1_8gyhr"]
+[ext_resource type="Texture2D" uid="uid://bj1xpnruvhi60" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/21.png" id="2_vxjtx"]
+[ext_resource type="Texture2D" uid="uid://bowgdrkmnu2p2" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/14.png" id="3_hebxi"]
+[ext_resource type="Texture2D" uid="uid://bu1fggwchtnmu" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/20.png" id="4_uby6u"]
+[ext_resource type="Texture2D" uid="uid://bm4pl8rs4j88y" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/5.png" id="5_586i2"]
+[ext_resource type="Texture2D" uid="uid://c3k7dhgs42cep" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/18.png" id="6_vi68p"]
+[ext_resource type="Texture2D" uid="uid://bekbcclpvqi0h" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/19.png" id="7_vyi6c"]
+
+[node name="Hunters" type="Node2D"]
+
+[node name="8" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(235, 68)
+scale = Vector2(3, 3)
+texture = ExtResource("1_8gyhr")
+
+[node name="9" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(267, 68)
+scale = Vector2(3, 3)
+texture = ExtResource("2_vxjtx")
+
+[node name="10" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(299, 68)
+scale = Vector2(3, 3)
+texture = ExtResource("3_hebxi")
+
+[node name="11" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(330, 68)
+scale = Vector2(3, 3)
+texture = ExtResource("4_uby6u")
+
+[node name="12" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(361, 67)
+scale = Vector2(3, 3)
+texture = ExtResource("5_586i2")
+
+[node name="13" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(394.00003, 67)
+scale = Vector2(3, 3)
+texture = ExtResource("6_vi68p")
+
+[node name="14" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(427.00003, 68)
+scale = Vector2(3, 3)
+texture = ExtResource("7_vyi6c")

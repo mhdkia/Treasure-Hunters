@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cyr7mvov6invp"
+path="res://.godot/imported/Minigame Monkey.ogg-7b0aa4d7e5b38db786288209f1e28c1e.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Various Themes/Minigame Monkey.ogg"
+dest_files=["res://.godot/imported/Minigame Monkey.ogg-7b0aa4d7e5b38db786288209f1e28c1e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

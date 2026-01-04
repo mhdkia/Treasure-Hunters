@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c7o8jkadar07p"
+path="res://.godot/imported/Remnants of What Once Was.ogg-34e3c4b0175c7a8913779709d59124aa.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Towns/Remnants of What Once Was.ogg"
+dest_files=["res://.godot/imported/Remnants of What Once Was.ogg-34e3c4b0175c7a8913779709d59124aa.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

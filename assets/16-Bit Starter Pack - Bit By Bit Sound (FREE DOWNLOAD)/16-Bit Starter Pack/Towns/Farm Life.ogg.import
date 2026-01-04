@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://biv56w8tsdsit"
+path="res://.godot/imported/Farm Life.ogg-e1aace67ea5789919a4878a90fe4a2bb.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Towns/Farm Life.ogg"
+dest_files=["res://.godot/imported/Farm Life.ogg-e1aace67ea5789919a4878a90fe4a2bb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

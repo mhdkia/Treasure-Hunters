@@ -1,0 +1,135 @@
+[gd_scene load_steps=11 format=3 uid="uid://t3xmjlj8a7dv"]
+
+[ext_resource type="Texture2D" uid="uid://b1o4sifqobp7x" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Prefabs/9.png" id="1_k4uud"]
+[ext_resource type="Script" uid="uid://dg4c78o1h5h8d" path="res://Scripts/option.gd" id="1_y1wjk"]
+[ext_resource type="Texture2D" uid="uid://mcxx5yvuqi30" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/15.png" id="3_qav1u"]
+[ext_resource type="Texture2D" uid="uid://dlrskkn2alufb" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/16.png" id="4_iebcc"]
+[ext_resource type="Texture2D" uid="uid://bu1fggwchtnmu" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/20.png" id="5_avsxy"]
+[ext_resource type="Texture2D" uid="uid://bpp6uh1615kir" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/9.png" id="6_450nh"]
+[ext_resource type="Texture2D" uid="uid://bowgdrkmnu2p2" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/14.png" id="7_f3f0s"]
+[ext_resource type="Texture2D" uid="uid://bekbcclpvqi0h" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/19.png" id="8_pw8i3"]
+[ext_resource type="Script" uid="uid://c6q7xh5arg3wv" path="res://Scripts/h_slider.gd" id="9_qav1u"]
+[ext_resource type="AudioStream" uid="uid://ssrqpf2smqj7" path="res://assets/JDSherbert - Ultimate UI SFX Pack (FREE)/JDSherbert - Ultimate UI SFX Pack/Free/Stereo/ogg/JDSherbert - Ultimate UI SFX Pack - Select - 2.ogg" id="10_iebcc"]
+
+[node name="Option" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y1wjk")
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -168.0
+offset_top = -123.0
+offset_right = 173.0
+offset_bottom = 133.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_k4uud")
+metadata/_edit_lock_ = true
+
+[node name="Title" type="Node" parent="."]
+
+[node name="15" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(353, 130)
+scale = Vector2(8, 8)
+texture = ExtResource("3_qav1u")
+metadata/_edit_lock_ = true
+
+[node name="16" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(440, 130)
+scale = Vector2(8, 8)
+texture = ExtResource("4_iebcc")
+metadata/_edit_lock_ = true
+
+[node name="17" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(522, 130)
+scale = Vector2(8, 8)
+texture = ExtResource("5_avsxy")
+metadata/_edit_lock_ = true
+
+[node name="18" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(607, 130)
+scale = Vector2(8, 8)
+texture = ExtResource("6_450nh")
+metadata/_edit_lock_ = true
+
+[node name="19" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(699, 130)
+scale = Vector2(8, 8)
+texture = ExtResource("3_qav1u")
+metadata/_edit_lock_ = true
+
+[node name="20" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(787, 130)
+scale = Vector2(8, 8)
+texture = ExtResource("7_f3f0s")
+metadata/_edit_lock_ = true
+
+[node name="21" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(874, 130)
+scale = Vector2(8, 8)
+texture = ExtResource("8_pw8i3")
+metadata/_edit_lock_ = true
+
+[node name="BackButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 488.0
+offset_top = 562.0
+offset_right = 693.0
+offset_bottom = 653.0
+theme_override_font_sizes/font_size = 60
+text = "Retour"
+metadata/_edit_lock_ = true
+
+[node name="Credits" type="Button" parent="."]
+layout_mode = 0
+offset_left = 484.0
+offset_top = 421.0
+offset_right = 689.0
+offset_bottom = 512.0
+theme_override_font_sizes/font_size = 60
+text = "Credits"
+metadata/_edit_lock_ = true
+
+[node name="HSlider" type="HSlider" parent="."]
+layout_mode = 0
+offset_left = 569.0
+offset_top = 232.0
+offset_right = 869.16626
+offset_bottom = 283.678
+max_value = 1.0
+step = 0.01
+value = 1.0
+script = ExtResource("9_qav1u")
+
+[node name="LabelVolume" type="Label" parent="."]
+layout_mode = 0
+offset_left = 361.0
+offset_top = 220.0
+offset_right = 545.0
+offset_bottom = 289.0
+theme_override_font_sizes/font_size = 50
+text = "Volume"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_iebcc")
+
+[connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="Credits" to="." method="_on_credits_pressed"]
+[connection signal="value_changed" from="HSlider" to="HSlider" method="_on_value_changed"]

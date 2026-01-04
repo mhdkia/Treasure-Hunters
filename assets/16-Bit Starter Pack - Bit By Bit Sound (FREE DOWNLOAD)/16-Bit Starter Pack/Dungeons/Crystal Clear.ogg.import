@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ccx5gq504u4mu"
+path="res://.godot/imported/Crystal Clear.ogg-be897bec61a12b4367fb726ea257d452.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Dungeons/Crystal Clear.ogg"
+dest_files=["res://.godot/imported/Crystal Clear.ogg-be897bec61a12b4367fb726ea257d452.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

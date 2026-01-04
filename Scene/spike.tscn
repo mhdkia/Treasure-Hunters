@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://ca35ra3stjwcl"]
+
+[ext_resource type="Script" uid="uid://bvgsseuv0i5ot" path="res://Scripts/spike.gd" id="1_wrgfn"]
+[ext_resource type="Texture2D" uid="uid://xgk2py4gaqdr" path="res://Treasure Hunters/Palm Tree Island/Sprites/Objects/Spikes/Spikes.png" id="2_x4cf1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_87k2k"]
+size = Vector2(62.5, 28)
+
+[node name="Spike" type="Area2D"]
+script = ExtResource("1_wrgfn")
+knockback_force = 2.0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(2, 2)
+texture = ExtResource("2_x4cf1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-2.25, 18)
+shape = SubResource("RectangleShape2D_87k2k")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

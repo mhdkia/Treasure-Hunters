@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3 uid="uid://dma0ly3jjhqda"]
+
+[ext_resource type="Script" uid="uid://gid185ww6w43" path="res://Scripts/moving_platform.gd" id="1_lecpt"]
+[ext_resource type="Texture2D" uid="uid://dixiy7ay7usdb" path="res://Treasure Hunters/Palm Tree Island/Sprites/Terrain/Terrain (32x32).png" id="2_2cvep"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2cvep"]
+size = Vector2(96, 25)
+
+[node name="MovingPlatform" type="AnimatableBody2D"]
+script = ExtResource("1_lecpt")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_2cvep")
+hframes = 5
+vframes = 6
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-7, 0.5)
+shape = SubResource("RectangleShape2D_2cvep")
+
+[node name="PathPoint" type="Node2D" parent="."]
+
+[node name="StartPoint" type="Marker2D" parent="PathPoint"]
+position = Vector2(-209, -1)
+
+[node name="EndPoint" type="Marker2D" parent="PathPoint"]
+position = Vector2(168, 2)

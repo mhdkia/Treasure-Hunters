@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://csn3r8b3ydcaj"
+path="res://.godot/imported/Hall of the King.ogg-7323ce8e51f23b4fa769d93fe0ea6d5d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Various Themes/Hall of the King.ogg"
+dest_files=["res://.godot/imported/Hall of the King.ogg-7323ce8e51f23b4fa769d93fe0ea6d5d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

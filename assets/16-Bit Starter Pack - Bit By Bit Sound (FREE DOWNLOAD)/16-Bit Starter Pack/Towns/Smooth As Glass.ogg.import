@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c7hrlek1b2evk"
+path="res://.godot/imported/Smooth As Glass.ogg-3b830b1785414cfb1db24f6d424c2a9b.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Towns/Smooth As Glass.ogg"
+dest_files=["res://.godot/imported/Smooth As Glass.ogg-3b830b1785414cfb1db24f6d424c2a9b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

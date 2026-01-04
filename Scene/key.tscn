@@ -1,0 +1,64 @@
+[gd_scene load_steps=13 format=3 uid="uid://cx6yw4l8jpfex"]
+
+[ext_resource type="Script" uid="uid://dqdlxf5mjix1s" path="res://Scripts/key.gd" id="1_eg3k7"]
+[ext_resource type="Texture2D" uid="uid://belyy4fe2eg6s" path="res://Treasure Hunters/Merchant Ship/Sprites/Chest Key/Idle/1.png" id="2_l71ov"]
+[ext_resource type="Texture2D" uid="uid://bqwse4mo6bbyd" path="res://Treasure Hunters/Merchant Ship/Sprites/Chest Key/Idle/2.png" id="3_0kloh"]
+[ext_resource type="Texture2D" uid="uid://bu2mnwluy00hh" path="res://Treasure Hunters/Merchant Ship/Sprites/Chest Key/Idle/3.png" id="4_a1l8f"]
+[ext_resource type="Texture2D" uid="uid://besh5f83mxhik" path="res://Treasure Hunters/Merchant Ship/Sprites/Chest Key/Idle/4.png" id="5_oonu1"]
+[ext_resource type="Texture2D" uid="uid://368algk7on1l" path="res://Treasure Hunters/Merchant Ship/Sprites/Chest Key/Idle/5.png" id="6_lal8a"]
+[ext_resource type="Texture2D" uid="uid://c5hdp76yvoth5" path="res://Treasure Hunters/Merchant Ship/Sprites/Chest Key/Idle/6.png" id="7_ec6ey"]
+[ext_resource type="Texture2D" uid="uid://1f3s7mdi5p0q" path="res://Treasure Hunters/Merchant Ship/Sprites/Chest Key/Idle/7.png" id="8_wdha5"]
+[ext_resource type="Texture2D" uid="uid://by0k8hyh32wdv" path="res://Treasure Hunters/Merchant Ship/Sprites/Chest Key/Idle/8.png" id="9_7xtei"]
+[ext_resource type="AudioStream" uid="uid://foy7faie85j4" path="res://assets/Sounds/sfx_magic.ogg" id="10_0kloh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_eg3k7"]
+radius = 17.029387
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_plg1m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_l71ov")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_0kloh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_a1l8f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_oonu1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_lal8a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ec6ey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_wdha5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_7xtei")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Key" type="Area2D"]
+script = ExtResource("1_eg3k7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_eg3k7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_plg1m")
+frame_progress = 0.95138454
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_0kloh")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

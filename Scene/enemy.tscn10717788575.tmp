@@ -1,0 +1,62 @@
+[gd_scene load_steps=13 format=3 uid="uid://cqdmndpogvutv"]
+
+[ext_resource type="Script" uid="uid://bhyvi0moukwxx" path="res://Scripts/enemy.gd" id="1_4jekx"]
+[ext_resource type="Texture2D" uid="uid://byta7k0qe2amv" path="res://Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 01.png" id="1_yww8s"]
+[ext_resource type="Texture2D" uid="uid://fpub6gbt6ben" path="res://Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 02.png" id="2_5op34"]
+[ext_resource type="Texture2D" uid="uid://omj6r7oid4y3" path="res://Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 03.png" id="3_r6llc"]
+[ext_resource type="Texture2D" uid="uid://7t6j4fymmr8f" path="res://Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 09.png" id="4_00taw"]
+[ext_resource type="Texture2D" uid="uid://bi0avt4mlwcmj" path="res://Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 08.png" id="5_lgux2"]
+[ext_resource type="Texture2D" uid="uid://coo3o2f2t4wkh" path="res://Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 07.png" id="6_r3ffy"]
+[ext_resource type="Texture2D" uid="uid://bnhy7yj5bl0dx" path="res://Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 06.png" id="7_5jr7y"]
+[ext_resource type="Texture2D" uid="uid://g1nthmg26by7" path="res://Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 04.png" id="8_myw4n"]
+[ext_resource type="Texture2D" uid="uid://ceuijt2hdn1lf" path="res://Treasure Hunters/The Crusty Crew/Sprites/Crabby/01-Idle/Idle 05.png" id="9_iepwm"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4jekx"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_c152g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_yww8s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_5op34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_r6llc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_00taw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_lgux2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_r3ffy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5jr7y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_myw4n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_iepwm")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="Enemy" type="CharacterBody2D" groups=["enemy"]]
+script = ExtResource("1_4jekx")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_4jekx")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_c152g")
+animation = &"idle"

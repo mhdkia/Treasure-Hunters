@@ -1,0 +1,73 @@
+[gd_scene load_steps=12 format=3 uid="uid://bvrl1yxhqm86u"]
+
+[ext_resource type="Texture2D" uid="uid://bn4qqtfoat6dc" path="res://Treasure Hunters/Shooter Traps/Sprites/Cannon/Cannon Fire/4.png" id="1_iokea"]
+[ext_resource type="Script" uid="uid://cl71gs60reeid" path="res://Scripts/cannon.gd" id="1_sfdgm"]
+[ext_resource type="PackedScene" uid="uid://dbpmw1bkgxas6" path="res://Scene/bullet.tscn" id="2_wp5xt"]
+[ext_resource type="Texture2D" uid="uid://cbd6mrftspxgn" path="res://Treasure Hunters/Shooter Traps/Sprites/Cannon/Cannon Fire/1.png" id="4_havv0"]
+[ext_resource type="Texture2D" uid="uid://ckx0h7rvjyedw" path="res://Treasure Hunters/Shooter Traps/Sprites/Cannon/Cannon Fire/2.png" id="5_tpwpf"]
+[ext_resource type="Texture2D" uid="uid://k6cpu8i1ei6d" path="res://Treasure Hunters/Shooter Traps/Sprites/Cannon/Cannon Fire/3.png" id="6_6qkau"]
+[ext_resource type="Texture2D" uid="uid://ciu2svtqsl0ww" path="res://Treasure Hunters/Shooter Traps/Sprites/Cannon/Cannon Fire/5.png" id="7_3jsrt"]
+[ext_resource type="Texture2D" uid="uid://dk7isgfrwqpwg" path="res://Treasure Hunters/Shooter Traps/Sprites/Cannon/Cannon Fire/6.png" id="8_upxah"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_78qic"]
+animations = [{
+"frames": [{
+"duration": 1.01,
+"texture": ExtResource("4_havv0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tpwpf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_6qkau")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_iokea")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_3jsrt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_upxah")
+}],
+"loop": true,
+"name": &"default",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wp5xt"]
+size = Vector2(39.5, 21)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yc0nn"]
+
+[node name="Cannon" type="StaticBody2D" groups=["traps"]]
+scale = Vector2(2, 2)
+script = ExtResource("1_sfdgm")
+bullet_scene = ExtResource("2_wp5xt")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_78qic")
+frame_progress = 0.37280798
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 1
+texture = ExtResource("1_iokea")
+
+[node name="Timer" type="Timer" parent="."]
+autostart = true
+
+[node name="Marker2D_Shoot" type="Marker2D" parent="."]
+position = Vector2(-20, -1)
+
+[node name="Hitbox" type="Area2D" parent="." groups=["traps"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+position = Vector2(0.75, 0.5)
+shape = SubResource("RectangleShape2D_wp5xt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_yc0nn")
+
+[connection signal="timeout" from="Timer" to="." method="_on_Timer_timeout"]
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]

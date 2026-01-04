@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bxv31p5leyxgp"
+path="res://.godot/imported/Ghost Alley.ogg-13773954183c96b45348c3bbc1fd3985.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Towns/Ghost Alley.ogg"
+dest_files=["res://.godot/imported/Ghost Alley.ogg-13773954183c96b45348c3bbc1fd3985.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://sofecjcb0h78"]
+
+[ext_resource type="TileSet" uid="uid://bk7q88yx5npa8" path="res://Map Tilesets/level.tres" id="1_yeu87"]
+
+[node name="Level_5" type="Node2D"]
+
+[node name="Sol" type="TileMapLayer" parent="."]
+tile_set = ExtResource("1_yeu87")

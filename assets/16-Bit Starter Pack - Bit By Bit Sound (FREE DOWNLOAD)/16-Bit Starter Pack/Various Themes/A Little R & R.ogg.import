@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bcjjihgn0xqm5"
+path="res://.godot/imported/A Little R & R.ogg-e8b0af4cc95d64cd5af326cfa393f68e.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Various Themes/A Little R & R.ogg"
+dest_files=["res://.godot/imported/A Little R & R.ogg-e8b0af4cc95d64cd5af326cfa393f68e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

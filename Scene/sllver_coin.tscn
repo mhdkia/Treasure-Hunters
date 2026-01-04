@@ -1,0 +1,53 @@
+[gd_scene load_steps=9 format=3 uid="uid://d0e2fg78vyadn"]
+
+[ext_resource type="Script" uid="uid://dp7ognngm6ad3" path="res://Scripts/sllver_coin.gd" id="1_mnfu8"]
+[ext_resource type="Texture2D" uid="uid://qno5kywb77xy" path="res://Treasure Hunters/Pirate Treasure/Sprites/Silver Coin/01.png" id="2_mnfu8"]
+[ext_resource type="Texture2D" uid="uid://bybm45qngy5m6" path="res://Treasure Hunters/Pirate Treasure/Sprites/Silver Coin/02.png" id="3_hpiq5"]
+[ext_resource type="Texture2D" uid="uid://y1xn0irrjrnf" path="res://Treasure Hunters/Pirate Treasure/Sprites/Silver Coin/03.png" id="4_4jnlv"]
+[ext_resource type="Texture2D" uid="uid://bvjfj4h5c25yy" path="res://Treasure Hunters/Pirate Ship/Sprites/Decorations/04.png" id="5_8gb1u"]
+[ext_resource type="AudioStream" uid="uid://di8eubqvh7634" path="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/sfx_coin.ogg" id="6_hpiq5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7trp0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_mnfu8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hpiq5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_4jnlv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_8gb1u")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wleb1"]
+radius = 11.18034
+
+[node name="SllverCoin" type="Area2D"]
+script = ExtResource("1_mnfu8")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_7trp0")
+animation = &"run"
+frame_progress = 0.49897742
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, 0)
+shape = SubResource("CircleShape2D_wleb1")
+
+[node name="Silver_sound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_hpiq5")
+volume_db = 6.42
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bd8oo2m2optg"
+path="res://.godot/imported/Final Showdown.ogg-246488a93cf80a9782c4c43fb6f7c156.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Battle/Final Showdown.ogg"
+dest_files=["res://.godot/imported/Final Showdown.ogg-246488a93cf80a9782c4c43fb6f7c156.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

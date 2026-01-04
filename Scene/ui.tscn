@@ -1,0 +1,154 @@
+[gd_scene load_steps=4 format=3 uid="uid://ubcrlk764l66"]
+
+[ext_resource type="Script" uid="uid://ddg26finxkte8" path="res://Scripts/ui.gd" id="1_urowa"]
+[ext_resource type="Script" uid="uid://o6v1wg855yv4" path="res://Scripts/game_over_ui.gd" id="2_lfpiq"]
+[ext_resource type="Texture2D" uid="uid://belyy4fe2eg6s" path="res://Treasure Hunters/Merchant Ship/Sprites/Chest Key/Idle/1.png" id="2_ls17r"]
+
+[node name="UI" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_urowa")
+
+[node name="CoinLabel" type="Label" parent="."]
+offset_left = 25.654999
+offset_top = 70.3074
+offset_right = 65.655
+offset_bottom = 93.3074
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "Coins : "
+
+[node name="KeyHUD" type="HBoxContainer" parent="."]
+offset_left = 12.0
+offset_top = 110.0
+offset_right = 173.0
+offset_bottom = 219.0
+
+[node name="KeyIcon" type="Sprite2D" parent="KeyHUD"]
+visible = false
+texture_filter = 1
+position = Vector2(67, 67)
+rotation = -1.5707964
+scale = Vector2(5, 5)
+texture = ExtResource("2_ls17r")
+
+[node name="GameOverUi" type="Control" parent="." groups=["game_over"]]
+process_mode = 2
+visible = false
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_lfpiq")
+
+[node name="Panel" type="Panel" parent="GameOverUi"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -233.0
+offset_top = -259.0
+offset_right = -13.0
+offset_bottom = -43.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="GameOverUi/Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -43.5
+offset_top = 15.0
+offset_right = 43.5
+offset_bottom = 38.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 25
+text = "Game Over"
+
+[node name="Label2" type="Label" parent="GameOverUi/Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -64.5
+offset_top = 74.5
+offset_right = 71.5
+offset_bottom = 109.5
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 15
+text = "N'abondonne pas"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GameOverUi/Panel"]
+layout_mode = 0
+offset_left = -29.5
+offset_top = 141.0
+offset_right = 208.5
+offset_bottom = 199.0
+theme_override_constants/separation = 25
+
+[node name="Button2" type="Button" parent="GameOverUi/Panel/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 15
+text = "Rejouer"
+
+[node name="Button" type="Button" parent="GameOverUi/Panel/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 15
+text = "Quitter"
+
+[node name="Panel" type="Panel" parent="."]
+process_mode = 2
+visible = false
+offset_left = 356.0
+offset_top = 96.0
+offset_right = 954.0
+offset_bottom = 581.0
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 210.0
+offset_top = 56.0
+offset_right = 355.0
+offset_bottom = 125.0
+theme_override_font_sizes/font_size = 50
+text = "Pause"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 0
+offset_left = 156.0
+offset_top = 159.0
+offset_right = 420.0
+offset_bottom = 398.0
+
+[node name="Resume" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "Reprendre"
+
+[node name="Menu" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "Menu"
+
+[node name="Quitter" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "Quitter"
+
+[connection signal="pressed" from="GameOverUi/Panel/HBoxContainer/Button2" to="GameOverUi" method="_on_button_2_pressed"]
+[connection signal="pressed" from="GameOverUi/Panel/HBoxContainer/Button" to="GameOverUi" method="_on_button_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/Resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/Menu" to="." method="_on_menu_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/Quitter" to="." method="_on_quitter_pressed"]

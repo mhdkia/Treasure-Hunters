@@ -1,0 +1,37 @@
+[gd_scene load_steps=6 format=3 uid="uid://itgjym331hi"]
+
+[ext_resource type="Script" uid="uid://ehibix5fjk3d" path="res://Scripts/chest.gd" id="1_gw8v6"]
+[ext_resource type="Texture2D" uid="uid://cil7ck2vctgbi" path="res://Treasure Hunters/Palm Tree Island/Sprites/Objects/Chest/Chest Close 01.png" id="2_imxax"]
+[ext_resource type="PackedScene" uid="uid://cx6yw4l8jpfex" path="res://Scene/key.tscn" id="2_oialx"]
+[ext_resource type="Texture2D" uid="uid://m872d5vl1a6k" path="res://Keyboard Letters and Symbols.png" id="4_oialx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oialx"]
+size = Vector2(130, 58)
+
+[node name="Chest" type="Area2D"]
+script = ExtResource("1_gw8v6")
+key_scene = ExtResource("2_oialx")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(2, 2)
+texture = ExtResource("2_imxax")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(3, 5)
+shape = SubResource("RectangleShape2D_oialx")
+
+[node name="Key" type="Node2D" parent="."]
+
+[node name="KeyboardLettersAndSymbols" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 1
+position = Vector2(1, -41)
+scale = Vector2(2, 2)
+texture = ExtResource("4_oialx")
+hframes = 8
+vframes = 14
+frame = 20
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

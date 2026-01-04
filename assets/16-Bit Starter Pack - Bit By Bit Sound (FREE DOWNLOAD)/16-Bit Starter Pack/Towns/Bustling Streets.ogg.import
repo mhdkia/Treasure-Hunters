@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b3varhbklaq4v"
+path="res://.godot/imported/Bustling Streets.ogg-95bebfe70368e4d486f05ce6c08582c3.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Towns/Bustling Streets.ogg"
+dest_files=["res://.godot/imported/Bustling Streets.ogg-95bebfe70368e4d486f05ce6c08582c3.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

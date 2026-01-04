@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bihdg3elg0q57"
+path="res://.godot/imported/If It's a Fight You Want.ogg-f8e5e55f2017f95e575eb1d44c78249c.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Battle/If It's a Fight You Want.ogg"
+dest_files=["res://.godot/imported/If It's a Fight You Want.ogg-f8e5e55f2017f95e575eb1d44c78249c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

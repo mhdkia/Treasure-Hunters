@@ -1,0 +1,60 @@
+[gd_scene load_steps=7 format=3 uid="uid://dxbvwpiylsm7y"]
+
+[ext_resource type="Texture2D" uid="uid://bu1fggwchtnmu" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/20.png" id="1_ai2q8"]
+[ext_resource type="Texture2D" uid="uid://c3k7dhgs42cep" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/18.png" id="2_upngb"]
+[ext_resource type="Texture2D" uid="uid://bm4pl8rs4j88y" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/5.png" id="3_o8o0r"]
+[ext_resource type="Texture2D" uid="uid://cs1yaolm1m0kr" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/1.png" id="4_qgunf"]
+[ext_resource type="Texture2D" uid="uid://bekbcclpvqi0h" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/19.png" id="5_l4j8s"]
+[ext_resource type="Texture2D" uid="uid://bj1xpnruvhi60" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/21.png" id="6_uhynl"]
+
+[node name="Treasure" type="Node2D"]
+position = Vector2(38, -16)
+scale = Vector2(2, 2)
+
+[node name="20" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(170, 96)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ai2q8")
+
+[node name="21" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(194, 96)
+scale = Vector2(2, 2)
+texture = ExtResource("2_upngb")
+
+[node name="22" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(221, 95)
+scale = Vector2(2, 2)
+texture = ExtResource("3_o8o0r")
+
+[node name="23" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(248, 95)
+scale = Vector2(2, 2)
+texture = ExtResource("4_qgunf")
+
+[node name="24" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(327, 95)
+scale = Vector2(2, 2)
+texture = ExtResource("2_upngb")
+
+[node name="27" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(351, 96)
+scale = Vector2(2, 2)
+texture = ExtResource("3_o8o0r")
+
+[node name="25" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(275, 95)
+scale = Vector2(2, 2)
+texture = ExtResource("5_l4j8s")
+
+[node name="26" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(299, 96)
+scale = Vector2(2, 2)
+texture = ExtResource("6_uhynl")

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://1a87jltjs5oj"
+path="res://.godot/imported/Merch City.ogg-f0e0ced39a9201729a44192eadac312a.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Towns/Merch City.ogg"
+dest_files=["res://.godot/imported/Merch City.ogg-f0e0ced39a9201729a44192eadac312a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

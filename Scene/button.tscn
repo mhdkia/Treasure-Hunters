@@ -1,0 +1,93 @@
+[gd_scene load_steps=15 format=3 uid="uid://hbp12hyoniwd"]
+
+[ext_resource type="Script" uid="uid://cvcty0hjm55yo" path="res://Scripts/button.gd" id="1_n4oq5"]
+[ext_resource type="Texture2D" uid="uid://cai5if6uxtojw" path="res://Treasure Hunters/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Turn 01.png" id="1_sh2xt"]
+[ext_resource type="Texture2D" uid="uid://bv3gfkmflag6f" path="res://Treasure Hunters/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Turn 02.png" id="2_n4oq5"]
+[ext_resource type="Texture2D" uid="uid://fwbyb2jqbo5v" path="res://Treasure Hunters/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Turn 03.png" id="3_iille"]
+[ext_resource type="Texture2D" uid="uid://cp6gj6jsm3gx8" path="res://Treasure Hunters/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Turn 04.png" id="4_rtie7"]
+[ext_resource type="Texture2D" uid="uid://bbngpdes67mex" path="res://Treasure Hunters/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Idle 01.png" id="5_mu8fe"]
+[ext_resource type="Texture2D" uid="uid://jj0ialqjsqxq" path="res://Treasure Hunters/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Idle 02.png" id="6_6lmag"]
+[ext_resource type="Texture2D" uid="uid://b2jwwysbky1oq" path="res://Treasure Hunters/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Idle 03.png" id="7_6ck1v"]
+[ext_resource type="Texture2D" uid="uid://i4ha8hk1nuoe" path="res://Treasure Hunters/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Idle 04.png" id="8_fm6f6"]
+[ext_resource type="Texture2D" uid="uid://cn26dlpgltxit" path="res://Treasure Hunters/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Idle 05.png" id="9_6d6gq"]
+[ext_resource type="Texture2D" uid="uid://bg8w0ixybco26" path="res://Treasure Hunters/Palm Tree Island/Sprites/Objects/Ship Helm/Ship Helm Idle 06.png" id="10_b52ev"]
+[ext_resource type="Texture2D" uid="uid://o8ars1bbksig" path="res://assets/Keyboard Letters and Symbols.png" id="12_iille"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tm7u3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_sh2xt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_n4oq5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_iille")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_rtie7")
+}],
+"loop": true,
+"name": &"action",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_mu8fe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_6lmag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_6ck1v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_fm6f6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_6d6gq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_b52ev")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_mu8fe")
+}],
+"loop": true,
+"name": &"stop",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_laf4j"]
+radius = 16.124516
+
+[node name="Button" type="Area2D"]
+scale = Vector2(1.5, 1.5)
+script = ExtResource("1_n4oq5")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_tm7u3")
+animation = &"stop"
+frame_progress = 0.20207047
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_laf4j")
+
+[node name="KeyboardLettersAndSymbols" type="Sprite2D" parent="."]
+visible = false
+texture_filter = 1
+position = Vector2(0.666667, -24)
+texture = ExtResource("12_iille")
+hframes = 8
+vframes = 14
+frame = 20
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

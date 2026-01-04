@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cd4b08pmi63a1"
+path="res://.godot/imported/No Sunlight Here.ogg-81f0903b353723cb63cac558e4282338.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Dungeons/No Sunlight Here.ogg"
+dest_files=["res://.godot/imported/No Sunlight Here.ogg-81f0903b353723cb63cac558e4282338.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

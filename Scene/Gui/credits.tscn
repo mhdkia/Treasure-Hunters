@@ -1,0 +1,117 @@
+[gd_scene load_steps=11 format=3 uid="uid://4jgi0k7ba1sq"]
+
+[ext_resource type="Script" uid="uid://itw87b1dy5au" path="res://Scripts/credits.gd" id="1_wgv05"]
+[ext_resource type="Texture2D" uid="uid://4yd8m86ywh5c" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/3.png" id="2_udfoq"]
+[ext_resource type="Texture2D" uid="uid://bmx3sqsk26rju" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Green Board/5.png" id="2_wgv05"]
+[ext_resource type="Texture2D" uid="uid://c3k7dhgs42cep" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/18.png" id="3_wgv05"]
+[ext_resource type="Texture2D" uid="uid://bm4pl8rs4j88y" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/5.png" id="4_6hkd7"]
+[ext_resource type="Texture2D" uid="uid://x5glpjmj0dy1" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/4.png" id="5_5d4c6"]
+[ext_resource type="Texture2D" uid="uid://bpp6uh1615kir" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/9.png" id="6_rpqr8"]
+[ext_resource type="Texture2D" uid="uid://bu1fggwchtnmu" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/20.png" id="7_8nojn"]
+[ext_resource type="Texture2D" uid="uid://bekbcclpvqi0h" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Big Text/19.png" id="9_6hkd7"]
+[ext_resource type="AudioStream" uid="uid://ssrqpf2smqj7" path="res://assets/JDSherbert - Ultimate UI SFX Pack (FREE)/JDSherbert - Ultimate UI SFX Pack/Free/Stereo/ogg/JDSherbert - Ultimate UI SFX Pack - Select - 2.ogg" id="10_6hkd7"]
+
+[node name="Credits" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_right = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wgv05")
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -118.0
+offset_top = -60.0
+offset_right = 124.0
+offset_bottom = 65.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_wgv05")
+metadata/_edit_lock_ = true
+
+[node name="Title" type="Node" parent="."]
+
+[node name="3" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(365.00003, 142)
+scale = Vector2(9, 9)
+texture = ExtResource("2_udfoq")
+metadata/_edit_lock_ = true
+
+[node name="4" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(463, 142)
+scale = Vector2(9, 9)
+texture = ExtResource("3_wgv05")
+metadata/_edit_lock_ = true
+
+[node name="5" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(563, 143)
+scale = Vector2(9, 9)
+texture = ExtResource("4_6hkd7")
+metadata/_edit_lock_ = true
+
+[node name="6" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(662.00006, 143)
+scale = Vector2(9, 9)
+texture = ExtResource("5_5d4c6")
+metadata/_edit_lock_ = true
+
+[node name="7" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(757, 143)
+scale = Vector2(9, 9)
+texture = ExtResource("6_rpqr8")
+metadata/_edit_lock_ = true
+
+[node name="8" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(851.00006, 143)
+scale = Vector2(9, 9)
+texture = ExtResource("7_8nojn")
+metadata/_edit_lock_ = true
+
+[node name="9" type="Sprite2D" parent="Title"]
+texture_filter = 1
+position = Vector2(946, 143)
+scale = Vector2(9, 9)
+texture = ExtResource("9_6hkd7")
+metadata/_edit_lock_ = true
+
+[node name="Backbutton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 535.0
+offset_top = 596.0
+offset_right = 707.0
+offset_bottom = 673.0
+theme_override_font_sizes/font_size = 50
+text = "Retour"
+metadata/_edit_lock_ = true
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 225.0
+offset_right = 1292.0
+offset_bottom = 374.0
+theme_override_font_sizes/font_size = 50
+text = "Ce jeu a été développé par teenwolf le shinobi sur godot engine 4.5"
+horizontal_alignment = 1
+autowrap_mode = 3
+metadata/_edit_lock_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10_6hkd7")
+
+[connection signal="pressed" from="Backbutton" to="." method="_on_backbutton_pressed"]

@@ -1,0 +1,90 @@
+[gd_scene load_steps=11 format=3 uid="uid://nyp7m5l168ja"]
+
+[ext_resource type="Texture2D" uid="uid://c7saxy0tn68qa" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons/3.png" id="1_5kn7p"]
+[ext_resource type="Texture2D" uid="uid://b6nxlko7ortuw" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons/4.png" id="2_txirn"]
+[ext_resource type="Texture2D" uid="uid://ct83x8smwgp16" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons/2.png" id="3_4ic1i"]
+[ext_resource type="Texture2D" uid="uid://bapu3nff6y5gr" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons/5.png" id="4_pkdew"]
+[ext_resource type="Texture2D" uid="uid://cjri0qhvq7itn" path="res://Treasure Hunters/Wood and Paper UI/Sprites/Mobile Buttons/Mobile Buttons/8.png" id="5_i064p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7ur07"]
+size = Vector2(25, 25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3e6dr"]
+size = Vector2(25, 25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wtc1d"]
+size = Vector2(25, 25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0dl0u"]
+size = Vector2(25, 25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_27432"]
+size = Vector2(25, 25)
+
+[node name="MobileUI" type="CanvasLayer"]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BtnAttack" type="TouchScreenButton" parent="Control"]
+texture_filter = 1
+position = Vector2(946, 477)
+scale = Vector2(5, 5)
+texture_normal = ExtResource("4_pkdew")
+shape = SubResource("RectangleShape2D_7ur07")
+passby_press = true
+action = "attack"
+
+[node name="DirectionButton" type="HBoxContainer" parent="Control"]
+layout_mode = 0
+offset_left = 163.0
+offset_top = 498.0
+offset_right = 465.0
+offset_bottom = 781.0
+theme_override_constants/separation = 50
+alignment = 1
+
+[node name="BtnLeft" type="TouchScreenButton" parent="Control/DirectionButton"]
+texture_filter = 1
+position = Vector2(-145.99998, -1.9999999)
+scale = Vector2(5, 5)
+texture_normal = ExtResource("1_5kn7p")
+shape = SubResource("RectangleShape2D_3e6dr")
+passby_press = true
+action = "gauche"
+
+[node name="Btnright" type="TouchScreenButton" parent="Control/DirectionButton"]
+texture_filter = 1
+scale = Vector2(5, 5)
+texture_normal = ExtResource("2_txirn")
+shape = SubResource("RectangleShape2D_wtc1d")
+passby_press = true
+action = "droite"
+
+[node name="OtherButton" type="VBoxContainer" parent="Control"]
+layout_mode = 0
+offset_left = -52.0
+offset_top = -38.0
+offset_right = -12.0
+offset_bottom = 2.0
+
+[node name="BtnJump" type="TouchScreenButton" parent="Control/OtherButton"]
+texture_filter = 1
+position = Vector2(1172, 594)
+scale = Vector2(5, 5)
+texture_normal = ExtResource("3_4ic1i")
+shape = SubResource("RectangleShape2D_0dl0u")
+passby_press = true
+action = "saut"
+
+[node name="BtnInteract" type="TouchScreenButton" parent="Control/OtherButton"]
+texture_filter = 1
+position = Vector2(1174.0001, 407.00003)
+scale = Vector2(5, 5)
+texture_normal = ExtResource("5_i064p")
+shape = SubResource("RectangleShape2D_27432")
+passby_press = true
+action = "interact"

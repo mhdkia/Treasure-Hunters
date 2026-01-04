@@ -1,0 +1,125 @@
+[gd_scene load_steps=18 format=3 uid="uid://b6rxaibsthuvt"]
+
+[ext_resource type="Script" uid="uid://b4q5nah7lldpf" path="res://Scripts/star_enenmy.gd" id="1_alqqq"]
+[ext_resource type="Texture2D" uid="uid://dk681jig5ilgu" path="res://Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 01.png" id="1_dgjkl"]
+[ext_resource type="Texture2D" uid="uid://bosf8fh17a5l8" path="res://Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 02.png" id="2_alqqq"]
+[ext_resource type="Texture2D" uid="uid://be4lrktyoaxux" path="res://Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 03.png" id="3_lpqd2"]
+[ext_resource type="Texture2D" uid="uid://dqcrvbu67gpj4" path="res://Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 04.png" id="4_coa5h"]
+[ext_resource type="Texture2D" uid="uid://cqcjraf8cs4nt" path="res://Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 05.png" id="5_vrsvj"]
+[ext_resource type="Texture2D" uid="uid://biiwt3ad3gqt5" path="res://Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 06.png" id="6_6g14o"]
+[ext_resource type="Texture2D" uid="uid://xbr5d5e6ynxg" path="res://Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 07.png" id="7_p7r70"]
+[ext_resource type="Texture2D" uid="uid://cw2fj52ml2iiu" path="res://Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 08.png" id="8_daarr"]
+[ext_resource type="AudioStream" uid="uid://ctmwshksieijl" path="res://assets/Sounds/sfx_throw.ogg" id="10_coa5h"]
+[ext_resource type="AudioStream" uid="uid://c7rkbp5rkwu2l" path="res://assets/Sounds/sfx_select.ogg" id="11_vrsvj"]
+[ext_resource type="AudioStream" uid="uid://brdabe5fa2kew" path="res://assets/Sounds/sfx_bump.ogg" id="12_vrsvj"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kfvgx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dgjkl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_alqqq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_lpqd2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_coa5h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_vrsvj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_6g14o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_p7r70")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_daarr")
+}],
+"loop": true,
+"name": &"default",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lpqd2"]
+size = Vector2(24, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_alqqq"]
+size = Vector2(25, 8.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_coa5h"]
+size = Vector2(161, 27)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vrsvj"]
+size = Vector2(26, 17)
+
+[node name="StarEnemy" type="CharacterBody2D" groups=["enemy"]]
+scale = Vector2(2, 2)
+script = ExtResource("1_alqqq")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_kfvgx")
+frame = 7
+frame_progress = 0.8821749
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 6)
+shape = SubResource("RectangleShape2D_lpqd2")
+
+[node name="Marker2D_Left" type="Marker2D" parent="."]
+position = Vector2(-62, 4)
+
+[node name="Marker2D_Right" type="Marker2D" parent="."]
+position = Vector2(80, 5)
+
+[node name="HeadArea" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HeadArea"]
+position = Vector2(0.5, -6.625)
+shape = SubResource("RectangleShape2D_alqqq")
+debug_color = Color(0.82309204, 0.0016932398, 0.9612326, 0.41960785)
+
+[node name="DetectZone" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectZone"]
+position = Vector2(8.5, 3.5)
+shape = SubResource("RectangleShape2D_coa5h")
+debug_color = Color(0.77368736, 0.4426532, 1.92523e-07, 0.41960785)
+
+[node name="BodyZone" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BodyZone"]
+position = Vector2(0, 5.5)
+shape = SubResource("RectangleShape2D_vrsvj")
+debug_color = Color(0.8678616, 0.32847452, 0.3531629, 0.41960785)
+
+[node name="AttackTimer" type="Timer" parent="."]
+wait_time = 0.2
+
+[node name="Healthbar" type="ProgressBar" parent="."]
+offset_left = -9.0
+offset_top = -17.000002
+offset_right = 80.99999
+offset_bottom = 9.999998
+scale = Vector2(0.2, 0.2)
+
+[node name="DeathSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("10_coa5h")
+
+[node name="DieSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("11_vrsvj")
+
+[node name="BumpSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("12_vrsvj")
+
+[connection signal="body_entered" from="HeadArea" to="." method="_on_head_area_body_entered"]
+[connection signal="body_entered" from="DetectZone" to="." method="_on_detect_zone_body_entered"]
+[connection signal="body_exited" from="DetectZone" to="." method="_on_detect_zone_body_exited"]
+[connection signal="body_entered" from="BodyZone" to="." method="_on_body_zone_body_entered"]
+[connection signal="body_exited" from="BodyZone" to="." method="_on_body_zone_body_exited"]
+[connection signal="timeout" from="AttackTimer" to="." method="_on_attack_timer_timeout"]

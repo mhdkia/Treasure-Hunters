@@ -1,0 +1,53 @@
+[gd_scene load_steps=9 format=3 uid="uid://dnl8nnq0yybk"]
+
+[ext_resource type="Script" uid="uid://cmjoeo2sdjtuv" path="res://Scripts/coin.gd" id="1_71t1m"]
+[ext_resource type="Texture2D" uid="uid://0qq1ceddpgps" path="res://Treasure Hunters/Pirate Treasure/Sprites/Gold Coin/01.png" id="2_e0oo1"]
+[ext_resource type="Texture2D" uid="uid://cyxqrogxlhcdp" path="res://Treasure Hunters/Pirate Treasure/Sprites/Gold Coin/02.png" id="3_d5vwu"]
+[ext_resource type="Texture2D" uid="uid://dxu5jxa78he13" path="res://Treasure Hunters/Pirate Treasure/Sprites/Gold Coin/03.png" id="4_xltff"]
+[ext_resource type="Texture2D" uid="uid://ddn835u1oob1x" path="res://Treasure Hunters/Pirate Treasure/Sprites/Gold Coin/04.png" id="5_ca7v7"]
+[ext_resource type="AudioStream" uid="uid://b4scrmipwf4kg" path="res://assets/Sounds/sfx_gem.ogg" id="6_e0oo1"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kc2m0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_e0oo1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_d5vwu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xltff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ca7v7")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wleb1"]
+radius = 11.18034
+
+[node name="Coin" type="Area2D"]
+script = ExtResource("1_71t1m")
+amount = 5
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+texture_filter = 1
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_kc2m0")
+animation = &"run"
+frame_progress = 0.1434043
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1, 0)
+shape = SubResource("CircleShape2D_wleb1")
+
+[node name="CoinSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_e0oo1")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

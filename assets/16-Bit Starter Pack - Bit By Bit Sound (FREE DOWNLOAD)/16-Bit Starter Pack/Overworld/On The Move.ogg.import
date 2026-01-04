@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d0enrt1aqgkk8"
+path="res://.godot/imported/On The Move.ogg-845889ebb80f4fe4e053b9b9344add1d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/16-Bit Starter Pack - Bit By Bit Sound (FREE DOWNLOAD)/16-Bit Starter Pack/Overworld/On The Move.ogg"
+dest_files=["res://.godot/imported/On The Move.ogg-845889ebb80f4fe4e053b9b9344add1d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
